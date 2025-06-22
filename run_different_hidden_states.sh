@@ -37,6 +37,8 @@ done
 
 OUTPUT_DIR="summary_dump_15"
 LOG_DIR="logs_15"
+mkdir -p $OUTPUT_DIR
+mkdir -p $LOG_DIR
 
 for layer in  9 10 11 
 do
