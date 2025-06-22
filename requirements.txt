@@ -1,0 +1,5 @@
+sentence_transformers
+einops
+datasets
+transformers
+pyvene
