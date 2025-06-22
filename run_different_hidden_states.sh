@@ -31,8 +31,8 @@ do
     --target_layers $layer \
     --device $DEVICE \
     --seed $SEED \
-    --save_path "$OUTPUT_DIR/layer${layer}_alpha100.json" \
-    > "$LOG_DIR/layer${layer}_alpha100.txt"
+    --save_path "$OUTPUT_DIR" \
+    > "$LOG_DIR"
 done
 
 OUTPUT_DIR="summary_dump_15"
@@ -53,8 +53,8 @@ do
     --target_layers $layer \
     --device $DEVICE \
     --seed $SEED \
-    --save_path "$OUTPUT_DIR/layer${layer}_alpha15.json" \
-    > "$LOG_DIR/layer${layer}_alpha15.txt"
+    --save_path "$OUTPUT_DIR" \
+    > "$LOG_DIR"
 done
 
 
