@@ -74,7 +74,7 @@ done
 
 for layer in  9 10 11 
 do
-  echo "🔹 2.x 干预层实验：仅干预第 $layer 层的mlp"
+  echo "🔹 2.x 干预位置实验：仅干预第 $layer 层的mlp"
   python validation/val5_2.py \
     --model_name $MODEL_NAME \
     --num_directions $NUM_DIRECTIONS \

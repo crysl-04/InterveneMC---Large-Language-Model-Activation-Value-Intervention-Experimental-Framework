@@ -121,4 +121,8 @@ chmod +x run_baseline.sh
 ./run_baseline.sh
 ./run_all_layers.sh
 ./run_alpha.sh
+./run_different_hidden_states.sh
 ```
+
+### 执行以下命令以开始运行应用新算法实验：
+./run_new_algorithm.sh
