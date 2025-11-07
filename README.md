@@ -48,7 +48,6 @@ pip install git+https://github.com/davidbau/baukit.git
 
   * 上行：5 MB/s
   * 下行：5 MB/s
-* **计算节点**：`4090D-node87`
 * **镜像信息**：
 
   * 框架：PyTorch 2.5.1
